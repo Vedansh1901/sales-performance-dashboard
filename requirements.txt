@@ -1,0 +1,4 @@
+pandas
+oracledb
+pytest
+python-dotenv
